@@ -61,7 +61,7 @@ LLM-Prompt-Firewall/
 
 ### 3. What Does It Look Like in Action?
 
-> Live Video Demo: Watch the full walkthrough & live L0–L3 prompt-injection demo on LinkedIn (YOUR_LINKEDIN_VIDEO_LINK_HERE)
+> Live Video Demo: Watch the full walkthrough & live L0–L3 prompt-injection demo on LinkedIn (https://lnkd.in/p/dfaUJrhW)
 
 What you will see in the demo:
 - Running a **Normal Question** (`ALLOW`) about symmetric vs. asymmetric encryption and passing all layers with `0/100`.
