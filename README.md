@@ -53,6 +53,7 @@ LLM-Prompt-Firewall/
 │       ├── index.html    # Live firewall dashboard layout
 │       └── styles.css    # Dashboard styling
 ├── requirements.txt      # Required Python libraries
+├── Test Prompts.txt      # Sample prompts for testing L0–L3 layers
 └── README.md             # Project overview and setup guide
 ```
 
@@ -60,7 +61,7 @@ LLM-Prompt-Firewall/
 
 ### 3. What Does It Look Like in Action?
 
-> Live Video Demo: [Add your LinkedIn video demo link here]
+> Live Video Demo: Watch the full walkthrough & live L0–L3 prompt-injection demo on LinkedIn (YOUR_LINKEDIN_VIDEO_LINK_HERE)
 
 What you will see in the demo:
 - Running a **Normal Question** (`ALLOW`) about symmetric vs. asymmetric encryption and passing all layers with `0/100`.
